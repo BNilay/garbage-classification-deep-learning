@@ -1,0 +1,28 @@
+{
+    "model_name": "EfficientNetB0 Feature Extraction",
+    "model_file": "garbage_classifier.keras",
+    "classes": [
+        "cardboard",
+        "glass",
+        "metal",
+        "paper",
+        "plastic",
+        "trash"
+    ],
+    "class_to_idx": {
+        "cardboard": 0,
+        "glass": 1,
+        "metal": 2,
+        "paper": 3,
+        "plastic": 4,
+        "trash": 5
+    },
+    "num_classes": 6,
+    "image_height": 96,
+    "image_width": 128,
+    "channels": 3,
+    "color_mode": "RGB",
+    "normalization": "0-1",
+    "resize_interpolation": "INTER_AREA",
+    "tensorflow_version": "2.22.0"
+}
